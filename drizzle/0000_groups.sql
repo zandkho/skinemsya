@@ -1,0 +1,6 @@
+CREATE TABLE groups_data (
+  key_hash TEXT PRIMARY KEY NOT NULL,
+  revision INTEGER NOT NULL,
+  payload TEXT NOT NULL,
+  updated_at TEXT DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
